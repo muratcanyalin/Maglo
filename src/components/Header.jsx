@@ -42,7 +42,7 @@ const Header = ({ onMenuClick }) => {
           <span className="absolute top-0 right-0 w-2 h-2 bg-red-500 rounded-full border-2 border-white"></span>
         </button>
 
-        <div className="flex items-center gap-2 md:gap-3 pl-2 md:pl-4 border-l border-gray-100 relative">
+        <div className="bg-gray1 flex items-center gap-2 md:gap-3 pl-2 md:pl-4 border-l border-gray-100 relative">
           <div className="w-8 h-8 md:w-10 md:h-10 rounded-full overflow-hidden border border-gray-200">
             {user?.avatar || user?.image ? (
               <img src={user.avatar || user.image} alt="User Profile" className="w-full h-full object-cover" />

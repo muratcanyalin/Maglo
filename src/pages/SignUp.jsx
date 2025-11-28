@@ -80,14 +80,14 @@ const SignUp = () => {
         {/* Logo */}
         <div className="flex items-center gap-2">
            
-          <span className="text-xl font-bold tracking-tight text-gray-900"><img
+          <span><img
             src="images/logo.png" alt="" /></span>
         </div>
 
         {/* Content Container */}
         <div className="max-w-md w-full mx-auto mt-8 md:mt-10 mb-8 md:mb-10">
           <div className="mb-6 md:mb-8">
-            <h1 className="text-2xl md:text-3xl font-bold text-gray-900 mb-2">Create new account</h1>
+            <h1 className="text-2xl md:text-3xl font-semibold text-gray-900 mb-2">Create new account</h1>
             <p className="text-gray-500 text-xs md:text-sm">Welcome back! Please enter your details</p>
           </div>
 

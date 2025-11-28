@@ -60,10 +60,10 @@ const SignIn = () => {
   };
 
   return (
-    <div className="bg-white font-sans text-gray-900 h-screen overflow-hidden">
+    <div className="flex min-h-screen w-full font-sans antialiased text-gray-900 bg-white">
       <div className="flex w-full h-full">
         {/* Left Section: Login Form */}
-        <div className="w-full lg:w-1/2 flex flex-col p-8 md:p-16 lg:p-24 overflow-y-auto">
+        <div className="w-full lg:w-1/2 flex flex-col justify-between p-8 md:p-12 lg:p-20 bg-white">
           {/* Header/Logo */}
           <header className="mb-8 md:mb-12 lg:mb-20">
             <div className="flex items-center gap-2">

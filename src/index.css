@@ -1,67 +1,77 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
-@import url('https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&family=Space+Mono:wght@400;700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Gorditas:wght@400;700&display=swap');
-body {
-    margin: 0;
-    font-family: 'Kumbh Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
-    -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale;
-}
-
-.top359 {
-    top: -35px;
-    position: relative;
-}
-
-.bg-black {
-    background: linear-gradient(104.3deg, #4A4A49 2.66%, #20201F 90.57%);
-}
-
-code {
-    font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
-}
-
-.font-mono {
-    font-family: 'Space Mono', monospace;
-}
-
-.hide-scrollbar::-webkit-scrollbar {
-    display: none;
-}
-
-.hide-scrollbar {
-    -ms-overflow-style: none;
-    scrollbar-width: none;
-}
-
-
-/* Curvy underline for Sign In link */
-
-.curvy-underline {
-    position: relative;
-    display: inline-block;
-}
-
-.curvy-underline::after {
-    content: '';
-    position: absolute;
-    left: 0;
-    bottom: -6px;
-    width: 100%;
-    height: 6px;
-    background-image: url("data:image/svg+xml,%3Csvg width='40' height='6' viewBox='0 0 40 6' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M2 3C12.5 0.5 25.5 0.5 38 3' stroke='%23cdef5d' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
-    background-repeat: no-repeat;
-    background-size: 100% 100%;
-}
-
-
-/* Glass card effect */
-
-.glass-card {
-    background: linear-gradient(135deg, rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.2));
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
-}
+    @tailwind base;
+    @tailwind components;
+    @tailwind utilities;
+    @import url('https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&family=Space+Mono:wght@400;700&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Gorditas:wght@400;700&display=swap');
+    body {
+        margin: 0;
+        font-family: 'Kumbh Sans';
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+    
+    * {
+        font-family: 'Kumbh Sans';
+    }
+    
+    .top359 {
+        top: -35px;
+        position: relative;
+    }
+    
+    .bg-black2 {
+        background: #363a3f;
+    }
+    
+    .bg-black {
+        background: linear-gradient(104.3deg, #4A4A49 2.66%, #20201F 90.57%);
+    }
+    
+    .bg-gray1 {
+        background: rgba(250, 250, 250, 1);
+        border-radius: 100px;
+        padding: 10px;
+    }
+    
+    code {
+        font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+    }
+    
+    .font-mono {
+        font-family: 'Space Mono', monospace;
+    }
+    
+    .hide-scrollbar::-webkit-scrollbar {
+        display: none;
+    }
+    
+    .hide-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+    /* Curvy underline for Sign In link */
+    
+    .curvy-underline {
+        position: relative;
+        display: inline-block;
+    }
+    
+    .curvy-underline::after {
+        content: '';
+        position: absolute;
+        left: 0;
+        bottom: -6px;
+        width: 100%;
+        height: 6px;
+        background-image: url("data:image/svg+xml,%3Csvg width='40' height='6' viewBox='0 0 40 6' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M2 3C12.5 0.5 25.5 0.5 38 3' stroke='%23cdef5d' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+    }
+    /* Glass card effect */
+    
+    .glass-card {
+        background: linear-gradient(135deg, rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.2));
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+    }

@@ -156,7 +156,7 @@ const Dashboard = () => {
               {/* Stats Cards */}
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
                 {/* Card 1: Balance (Dark) */}
-                <div className="bg-gray-800 text-white p-4 md:p-6 rounded-[2rem] flex items-center gap-3 md:gap-4 shadow-lg shadow-gray-200 relative overflow-hidden">
+                <div className="bg-black2 text-white p-4 md:p-6 rounded-[2rem] flex items-center gap-3 md:gap-4 shadow-lg shadow-gray-200 relative overflow-hidden">
                   <div className="w-10 h-10 md:w-12 md:h-12 rounded-full bg-gray-700/50 flex items-center justify-center flex-shrink-0 text-[#bef264]">
                     <i className="fas fa-wallet text-xl md:text-2xl"></i>
                   </div>

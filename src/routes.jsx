@@ -21,7 +21,7 @@ const ProtectedRoute = ({ children }) => {
 };
 
 const PublicRoute = ({ children }) => {
-  const { loading } = useAuth();
+  const { isAuthenticated, loading } = useAuth();
 
   if (loading) {
     return (
@@ -31,7 +31,11 @@ const PublicRoute = ({ children }) => {
     );
   }
 
-  // Public sayfalara authenticated kullanıcılar da erişebilir (logout için)
+  // Eğer kullanıcı daha önce giriş yapmışsa ve çıkış yapmamışsa Dashboard'a yönlendir
+  if (isAuthenticated) {
+    return <Navigate to="/dashboard" replace />;
+  }
+
   return children;
 };
 
