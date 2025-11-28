@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Login</title>
+</head>
+<body>
+    <h1>Test Login</h1>
+    <p>Bu sayfa token'ı localStorage'a ekleyip dashboard'a yönlendirir.</p>
+    <button onclick="login()">Token'ı Ekle ve Dashboard'a Git</button>
+    <script>
+        function login() {
+            const token = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5Mjk4NDFkZTZjMjE1M2U5ZjQ4YmRiNyIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzY0MzI4NDc5LCJleHAiOjE3NjQ5MzMyNzl9.hFscsj2kjD0Io7s3gkEUUeEdgZ7QvWksPOteHJYccW4';
+            localStorage.setItem('token', token);
+            window.location.href = '/dashboard';
+        }
+    </script>
+</body>
+</html>
+
